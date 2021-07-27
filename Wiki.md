@@ -23,6 +23,7 @@ Design : CSS 등 UI 디자인 변경
 Refactor: 리팩토링
 
 Rename: 파일 혹은 폴더명만 수정하거나 옮기는 경우
+
 Remove: 파일 혹은 폴더를 삭제하는 작업만 수행하는 경우
 
 ### subject : 제목의 내용
