@@ -46,7 +46,9 @@ footer(선택) // -> 꼬리말
 ```html
 Feat: 무한 스크롤 구현
 Intersection Observer API를 활용하여 무한 스크롤을 구현
+```
 
+```html
 Feat: 추가 로그인 함수
 로그인 API 개발
 Resolves: #123
